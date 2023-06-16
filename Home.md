@@ -24,4 +24,4 @@ I don't stand responsible for what happens to your account/hardware. You must se
 1. Delete the `BepInEx` folder from the DEFAULT directory `C:\Program Files (x86)\Steam\steamapps\common\Drift86 V3`
 2. Delete `doorstop_config.ini` & `winhttp.dll`
 3. Go into `Drift86 V3_Data/Plugins` and delete `discord-rpc.dll`
-4. (Optional) Verify integrity of game files
+4. (Optional) Verify integrity of game files. Help can be found [here](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB)

@@ -1,0 +1,20 @@
+![Banner](https://sneaky.pink/images/d86banner.png)
+# Welcome to the Drift86 Community Updates wiki!
+
+### Looking for the [FAQ](https://github.com/MageSneaky/Drift86CE/wiki/Frequently-Asked-Questions) for more info?
+
+Before we continue
+- No account information is sent from this application Everything that is collected is stored locally.
+- This Mod/Patch/Update is completely open-source. You can [Compile](https://github.com/MageSneaky/Drift86CE/wiki/Compile) it yourself if you don't trust the official [Releases](https://github.com/MageSneaky/Drift86CE/releases).
+
+## Installation:
+
+Portable:
+1. Head to [Releases](https://github.com/TcNobo/TcNo-Acc-Switcher/releases) and download the .rar or .7z or .zip (They are the same)
+2. Extract the zip file into a folder. Then drag the files into DEFAULT directory `C:\Program Files (x86)\Steam\steamapps\common\Drift86 V3`
+3. Start Drift86 and enjoy
+
+#### Disclaimer
+```
+I don't stand responsible for what happens to your account/hardware. You must self take responsibility for your actions.
+```

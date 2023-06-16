@@ -18,3 +18,10 @@ Portable:
 ```
 I don't stand responsible for what happens to your account/hardware. You must self take responsibility for your actions.
 ```
+
+## Uninstall:
+
+1. Delete the `BepInEx` folder from the DEFAULT directory `C:\Program Files (x86)\Steam\steamapps\common\Drift86 V3`
+2. Delete `doorstop_config.ini` & `winhttp.dll`
+3. Go into `Drift86 V3_Data/Plugins` and delete `discord-rpc.dll`
+4. (Optional) Verify integrity of game files

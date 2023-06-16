@@ -7,6 +7,25 @@ Before we continue
 - No account information is sent from this application Everything that is collected is stored locally.
 - This Mod/Patch/Update is completely open-source. You can [Compile](https://github.com/MageSneaky/Drift86CE/wiki/Compile) it yourself if you don't trust the official [Releases](https://github.com/MageSneaky/Drift86CE/releases).
 
+## Configuration
+Config file at `C:\Program Files (x86)\Steam\steamapps\common\Drift86 V3\BepInEx\config\_D86_CE.cfg`
+
+In-Game Config Menu (Default F5)
+
+### Settings
+#### [Freecam]
+- FreeCamera Key (Default F)
+- Show Saved Locations Key (Default L)
+- Save Current FreeCamera Location Key (Default H)
+- FreeCamera Speed (Default 20)
+- FreeCamera Sensitivity (Default 100)
+- FreeCamera Smoothness (Default 3)
+- Show Player List (Default P)
+
+#### [General]
+- Display Name
+- Discord Presence (Default true/on)
+
 ## Installation:
 
 Portable:

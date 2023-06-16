@@ -1,4 +1,4 @@
-![Banner](https://sneaky.pink/images/d86banner.png)
+![Banner](other/images/banner.png)
 # Welcome to the Drift86 Community Updates wiki!
 
 ### Looking for the [FAQ](https://github.com/MageSneaky/Drift86CE/wiki/Frequently-Asked-Questions) for more info?
